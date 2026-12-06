@@ -12,30 +12,30 @@ include "../../Controller/RegistrationController.php";
 
     <form method="post" action="">
         <label for="name">Name:</label>
-        <input type="text" id="name" name="name" value="<?php echo htmlspecialchars($Name, ENT_QUOTES, 'UTF-8'); ?>">
+        <input type="text" id="name" name="name" value="<?php echo htmlspecialchars($Name); ?>">
         <span class="error">
-            <?php echo htmlspecialchars($NameError, ENT_QUOTES, 'UTF-8'); ?>
+            <?php echo htmlspecialchars($NameError); ?>
         </span>
         <br><br>
 
         <label for="email">Email:</label>
-        <input type="email" id="email" name="email" value="<?php echo htmlspecialchars($Email, ENT_QUOTES, 'UTF-8'); ?>">
+        <input type="email" id="email" name="email" value="<?php echo htmlspecialchars($Email); ?>">
         <span class="error">
-            <?php echo htmlspecialchars($EmailError, ENT_QUOTES, 'UTF-8'); ?>
+            <?php echo htmlspecialchars($EmailError); ?>
         </span>
         <br><br>
 
         <label for="website">Website:</label>
-        <input type="url" id="website" name="website" value="<?php echo htmlspecialchars($Website, ENT_QUOTES, 'UTF-8'); ?>">
+        <input type="url" id="website" name="website" value="<?php echo htmlspecialchars($Website); ?>">
         <span class="error">
-            <?php echo htmlspecialchars($WebsiteError, ENT_QUOTES, 'UTF-8'); ?>
+            <?php echo htmlspecialchars($WebsiteError); ?>
         </span>
         <br><br>
 
         <label for="comment">Comment:</label>
-        <textarea id="comment" name="comment" rows="3" cols="40"><?php echo htmlspecialchars($Comment, ENT_QUOTES, 'UTF-8'); ?></textarea>
+        <textarea id="comment" name="comment" rows="3" cols="40"><?php echo htmlspecialchars($Comment); ?></textarea>
         <span class="error">
-            <?php echo htmlspecialchars($CommentError, ENT_QUOTES, 'UTF-8'); ?>
+            <?php echo htmlspecialchars($CommentError); ?>
         </span>
         <br><br>
 
@@ -44,7 +44,7 @@ include "../../Controller/RegistrationController.php";
         <input type="radio" id="female" name="Gender" value="female" <?php if ($Gender == "female") echo "checked"; ?>> Female
         <input type="radio" id="other" name="Gender" value="other" <?php if ($Gender == "other") echo "checked"; ?>> Other
         <span class="error">
-            <?php echo htmlspecialchars($GenderError, ENT_QUOTES, 'UTF-8'); ?>
+            <?php echo htmlspecialchars($GenderError); ?>
         </span>
         <br><br>
 
